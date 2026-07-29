@@ -1,17 +1,29 @@
-<p align="center">
-  <h1 align="center">Vritti</h1>
-  <p align="center"><strong>The Autonomous Workforce Operating System for India</strong></p>
-  <p align="center">
-    AI-native · Config-driven · Mobile-first · Voice-first
-  </p>
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/VrittiHQ/VrittiHQ/main/brand-assets/logo-banner.png" alt="Vritti Logo" width="400" />
+  
+  # The AI-Native Workforce OS for India
+  
+  **Website** (Coming Soon) • **Documentation** (Coming Soon)
+</div>
 
 ---
 
-## What Is Vritti?
+### About Vritti
+Vritti is a unified management and intelligence platform for deskless workforces. We are building the infrastructure for Indian educational institutions and businesses to manage biometric attendance, payroll, leave, shifts, and kiosk fleet management seamlessly.
 
-Vritti is an AI-native platform that manages the entire workforce lifecycle — attendance, payroll, leave, shifts, compliance, and beyond — for any organization, from a 15-person garment unit to a 300-person hospital, on a single configurable codebase.
+### Our Technology Stack
+- **Backend:** FastAPI, Python, SQLAlchemy, PostgreSQL, pgvector (InsightFace)
+- **Frontend:** Next.js App Router, React, Tailwind CSS, shadcn/ui
+- **Mobile (Staff & Kiosk):** React Native CLI, Reanimated, VisionCamera
+- **Infrastructure:** Docker, Redis, Celery, MinIO
 
-We're building what Rippling built for the US, but architecturally designed for India's 500M+ deskless workers, 22 languages, and uniquely complex compliance landscape (PF, ESI, TDS, DPDP) — with autonomous AI agents that execute work, not just report on it.
+### Open Source & Public Repositories
+While our core product remains proprietary, we build in public where it helps the community:
+- **[VrittiHQ](https://github.com/VrittiHQ/VrittiHQ)**: Our marketing website and official brand assets.
+- **[Docs](https://github.com/VrittiHQ/docs)**: Public API documentation and integration guides.
 
 ---
+
+<div align="center">
+  <i>We are always looking for exceptional engineers and researchers to join us in building the future of workforce management.</i>
+</div>
